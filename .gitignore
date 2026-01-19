@@ -11,3 +11,14 @@ build/
 *.log
 venv/
 backend/venv/
+# Runtime & artifacts
+*.db
+*.sqlite3
+__pycache__/
+*.py[cod]
+frontend/dist/
+# Envs
+.venv/
+venv/
+# OS
+.DS_Store
